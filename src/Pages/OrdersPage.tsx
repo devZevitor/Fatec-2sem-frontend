@@ -21,7 +21,6 @@ export function OrdersPage() {
         window.location.href = "/" 
     }
     
-    
     return (
         <main  className="h-screen bg-[#FFFF] flex flex-col items-center justify-center gap-14 relative" >
             
@@ -58,7 +57,6 @@ export function OrdersPage() {
                 "
                 style={{ height: "70vh" }}
                 >
-
 
                 <CardHeader>
                     <CardTitle className="font-bold text-lg text-black">Meus Pedidos</CardTitle>

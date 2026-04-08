@@ -3,25 +3,6 @@ import { API_URL } from "../api";
 import { authFetch } from "../authFetch";
 import type { getAuthenticateType } from "../types/get-authenticate-type";
 
-// const fetchAuth = async (token?: string) => {
-
-//     const Headers: HeadersInit = {
-//         'Content-Type': 'application/json'
-//     };
-
-//     if(token){
-//         Headers['Authorization'] = `Bearer ${token}`;
-//     }
-
-//     const result = await fetch(`${API_URL}/auth`, {
-//         method: 'GET',
-//         headers: Headers, 
-//         credentials: 'include'
-//     })
-
-//     return result;
-// }
-
 export const useAuth = () => {
     return useQuery({
         queryKey: ['auth-admin'],

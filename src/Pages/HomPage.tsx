@@ -16,7 +16,6 @@ export  function HomePage(){
 
     useLoginRouterControl("/", "/dashboard", data || {ok: false, status: 0, authenticate: false}, isLoading);
 
-
     return (
         <main className="
             overflow-y-auto

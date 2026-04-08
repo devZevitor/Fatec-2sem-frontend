@@ -12,7 +12,6 @@ import { CardListUser } from "@/components/cardListUser"
 export  function DashboardPage(){
     const {isLoading, data, isError} = useAuth()
     const [shouldNavigate, setShouldNavigate] = useState(false)
-    
     const [toggle, setToggle] = useState<boolean>(false)
     const [activeCard, setActiveCard] = useState<"user" | "order" | "product" | null>(null)
     

@@ -9,8 +9,8 @@ export const useGetOrder = ()=> {
         queryFn: async (): Promise<getOrderUserType> => {
             const userId = localStorage.getItem("userId")
             const response = await authFetch(`${API_URL}/order/${userId || 1}`, {})
-
-             if (!response.ok) {
+ 
+            if (!response.ok) {
                 throw new Error(`Erro ao atualizar status: ${response.status}`)
             }
 

@@ -25,4 +25,4 @@ export const useGetOrdersUser = (userId: string | undefined) => {
     enabled: !!userId,
     retry: false,
   })
-  }
+}

@@ -18,3 +18,8 @@ export const useGetUsers = () => {
         }
     })
 }
+
+// tanStackQuery (cache, race condition)
+//axios (requisão)
+// useEffect (hook)
+//useState (hook)

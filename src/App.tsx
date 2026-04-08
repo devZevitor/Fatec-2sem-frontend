@@ -5,7 +5,6 @@ import { OrdersPage } from "./Pages/OrdersPage";
 import { DashboardPage } from "./Pages/Dashboard";
 
 const queryClient = new QueryClient()
-
 export function App() {
   
   return (
